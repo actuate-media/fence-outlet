@@ -52,7 +52,7 @@ html { overflow-anchor: none; scroll-padding-top: 110px; }
 .pk-trustrow svg { color: var(--fo-orange-600); }
 .pk-pause { display: none; }
 
-.pk-form { order: 1; position: relative; z-index: 4; display: flex; flex: 1 1 100%; flex-direction: column; gap: 14px; box-sizing: border-box; width: 100%; max-width: 100%; margin: 0 auto 24px; padding: 20px 18px 16px; background: var(--fo-white); border-radius: 20px; box-shadow: 0 30px 70px rgba(5, 18, 40, 0.30), 0 2px 8px rgba(13, 39, 80, 0.12); }
+.pk-form { order: 1; position: relative; z-index: 4; display: flex; flex: 1 0 100%; align-self: flex-start; flex-direction: column; gap: 14px; box-sizing: border-box; width: 100%; max-width: 100%; margin: 0 0 24px; padding: 20px 18px 16px; background: var(--fo-white); border-radius: 20px; box-shadow: 0 30px 70px rgba(5, 18, 40, 0.30), 0 2px 8px rgba(13, 39, 80, 0.12); }
 .pk-form-head { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 .pk-form-head h2 { color: var(--text-heading); font-size: 26px; line-height: 1.05; outline-offset: 4px; }
 .pk-form-head span { color: var(--fo-gray-600); font-size: 13px; font-weight: 700; letter-spacing: 0.04em; }
@@ -212,7 +212,7 @@ html { overflow-anchor: none; scroll-padding-top: 110px; }
 .pk-form-foot { display: flex; justify-content: center; padding-top: 12px; border-top: 1px solid var(--border-default); color: var(--fo-gray-700); font-size: 14px; font-weight: 600; }
 .pk-success { margin: 8px 0 12px; }
 
-.pk-pickets { order: 2; display: flex; flex-direction: column; min-width: 0; margin: 0 -12px; }
+.pk-pickets { order: 2; display: flex; flex: 1 0 100%; flex-direction: column; width: 100%; min-width: 0; margin: 0 -12px; }
 .pk-picket { position: relative; flex: 0 0 56px; min-width: 0; overflow: hidden; background: var(--fo-blue-800); transition: flex 420ms cubic-bezier(0.2, 0.6, 0.2, 1); }
 .pk-picket.is-open { flex-basis: 300px; }
 .pk-picket.is-showrooms.is-open { flex-basis: 440px; }
@@ -250,7 +250,7 @@ html { overflow-anchor: none; scroll-padding-top: 110px; }
   .pk-hero { padding: 0 24px; }
   .pk-intro { max-width: 720px; padding: 28px 0 20px; }
   .pk-intro h1 { font-size: 40px; }
-  .pk-form { max-width: 720px; margin-bottom: 32px; padding: 24px 26px 20px; }
+  .pk-form { max-width: 720px; margin: 0 auto 32px; padding: 24px 26px 20px; }
   .pk-form-head h2 { font-size: 30px; }
   .pk-svc label { font-size: 15px; }
   .pk-pickets { flex-direction: row; gap: 8px; min-height: 440px; margin: 12px 0 0; }
@@ -275,10 +275,10 @@ html { overflow-anchor: none; scroll-padding-top: 110px; }
   .pk-trustrow ul { color: var(--fo-white); font-size: 15px; gap: 4px 18px; }
   .pk-trustrow svg { color: var(--fo-orange-300); }
   .pk-pause { pointer-events: auto; display: flex; align-items: center; min-height: 34px; padding: 0 12px; border: 1px solid rgba(255, 255, 255, 0.45); border-radius: 999px; background: rgba(255, 255, 255, 0.14); color: var(--fo-white); font-family: var(--font-body); font-size: 13px; font-weight: 700; cursor: pointer; }
-  .pk-form { order: 2; flex: 0 1 440px; align-self: center; max-width: none; margin: 36px 40px 36px -28px; padding: 26px 28px 20px; }
+  .pk-form { order: 2; flex: 0 1 440px; align-self: center; width: auto; max-width: none; margin: 36px 40px 36px -28px; padding: 26px 28px 20px; }
   .pk-details { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); }
   .pk-form-head h2 { font-size: 32px; }
-  .pk-pickets { flex: 1; gap: 12px; min-height: 620px; margin: 22px 0 0 16px; }
+  .pk-pickets { flex: 1 1 auto; width: auto; gap: 12px; min-height: 620px; margin: 22px 0 0 16px; }
   .pk-picket { clip-path: polygon(0 28px, 28px 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 0 100%); }
   .pk-picket-panel { padding: 110px 40px 26px; }
   .pk-picket-copy h2 { font-size: 40px; }
