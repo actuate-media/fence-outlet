@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { headers } from 'next/headers';
 import { unstable_cache } from 'next/cache';
+import { AttributionTracker } from '@prenta/sections-react';
 import { ScriptTagGroup } from '@prenta/core/next/script-tags';
 import {
   resolveScriptTagsForPath,
@@ -98,6 +99,9 @@ export default async function SiteLayout({
       <body>
         <ScriptTagGroup codes={tags.body_open} idPrefix="body-open" />
         {children}
+        {/* Records the landing page's UTMs, click IDs and referrer, so a form
+            on another page still knows where the visitor came from. */}
+        <AttributionTracker />
         <ScriptTagGroup codes={tags.body_close} idPrefix="body-close" />
       </body>
     </html>
