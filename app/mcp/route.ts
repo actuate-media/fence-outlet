@@ -1,8 +1,10 @@
 import { authorizeMcpRequest } from '@prenta/core/api';
 import { handleMcpHttp } from '@prenta/mcp-server';
 import { GET as cms } from '../api/cms/[[...cms]]/route';
+import { ensureCmsDb } from '../../lib/cms-db';
 
 async function handle(request: Request): Promise<Response> {
+  ensureCmsDb();
   const auth = await authorizeMcpRequest(request);
   if (auth instanceof Response) return auth;
   return handleMcpHttp(request, {
