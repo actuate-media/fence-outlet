@@ -23,7 +23,7 @@
   "dependencies": {
     "@prenta/admin": "^2.16.7",
     "@prenta/component-blocks": "^0.3.2",
-    "@prenta/core": "^8.21.12",
+    "@prenta/core": "^8.26.0",
     "@prenta/mcp-server": "^2.3.9",
     "@prenta/platform-vercel": "^1.0.2",
     "@prenta/plugin-email": "^1.0.2",
@@ -31,7 +31,7 @@
     "@prenta/plugin-media": "^1.0.2",
     "@prenta/plugin-redirects": "^1.0.2",
     "@prenta/plugin-seo": "^2.0.2",
-    "@prenta/sections-react": "^0.20.28",
+    "@prenta/sections-react": "^0.22.3",
     "@prisma/adapter-pg": "^7.8.0",
     "@prisma/client": "^7.8.0",
     "@sentry/node": "^10.63.0",
